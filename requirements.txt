@@ -1,0 +1,11 @@
+transformers==4.57.6
+peft==0.22.0
+datasets
+accelerate
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+tqdm
+torch

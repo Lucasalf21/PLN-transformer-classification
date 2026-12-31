@@ -18,10 +18,10 @@ The notebook preserves the original experimental output. LoRA certainty achieved
 
 ## Reproduce in Colab
 
-1. Open the notebook (while this repository is private, sign into GitHub and authorize Colab's access if prompted).
+1. Open the notebook using the Colab badge above, or view the saved results directly on GitHub.
 2. Choose Runtime → Change runtime type → GPU.
 3. Run the setup cell. It installs dependencies and retrieves the original dataset with a SHA-256 integrity check.
-4. Run the preprocessing and model sections in order. Each experiment trains and evaluates a model; checkpoints are generated in the temporary runtime. Full reproduction is expensive and may require more than one free Colab session.
+4. Run the preprocessing and model sections in order. Each experiment trains and evaluates a model; checkpoints are generated in the temporary runtime. Full reproduction is compute-intensive and may require more than one free Colab session.
 
 The optional hosted-model section is historical and disabled by default. The results are archived from coursework; the adapted notebook has not been retrained on Colab. The original split uses task-specific stratification, so use caution comparing with the classical project's split. The original source notebook remains unchanged.
 
